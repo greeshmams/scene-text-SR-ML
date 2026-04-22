@@ -4,3 +4,7 @@ numpy
 opencv-python
 Pillow
 tqdm
+
+
+ML-SceneText dataset  is avloavble on this link
+https://drive.google.com/drive/folders/1EweqOSDRSs7uUW3ET84UwDFPX4ZTWZsg?usp=drive_link
